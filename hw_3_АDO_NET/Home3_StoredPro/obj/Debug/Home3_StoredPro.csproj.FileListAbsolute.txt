@@ -1,0 +1,8 @@
+C:\Users\az\source\repos\hw_3_АDO_NET\Home3_StoredPro\bin\Debug\Home3_StoredPro.exe.config
+C:\Users\az\source\repos\hw_3_АDO_NET\Home3_StoredPro\bin\Debug\Home3_StoredPro.exe
+C:\Users\az\source\repos\hw_3_АDO_NET\Home3_StoredPro\bin\Debug\Home3_StoredPro.pdb
+C:\Users\az\source\repos\hw_3_АDO_NET\Home3_StoredPro\obj\Debug\Home3_StoredPro.csproj.AssemblyReference.cache
+C:\Users\az\source\repos\hw_3_АDO_NET\Home3_StoredPro\obj\Debug\Home3_StoredPro.csproj.CoreCompileInputs.cache
+C:\Users\az\source\repos\hw_3_АDO_NET\Home3_StoredPro\obj\Debug\Home3_StoredPro.exe
+C:\Users\az\source\repos\hw_3_АDO_NET\Home3_StoredPro\obj\Debug\Home3_StoredPro.pdb
+C:\Users\az\source\repos\hw_3_АDO_NET\Home3_StoredPro\obj\Debug\Home3_StoredPro.exe.config
